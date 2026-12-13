@@ -5,9 +5,9 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: XBMC Addons\n"
-"Report-Msgid-Bugs-To: pkscout@kodi.tv\n"
+"Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2022-09-11 10:14+0000\n"
+"PO-Revision-Date: 2026-12-13 20:18+0000\n"
 "Last-Translator: Xean <xeanhort007@gmail.com>\n"
 "Language-Team: Catalan (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-scripts/script-keymap/ca_es/>\n"
 "Language: ca_es\n"
@@ -15,270 +15,270 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.14\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "An editor for keymap files"
-msgstr ""
+msgstr "Un editor de fitxers d'assignació de tecles"
 
 msgctxt "Addon Description"
 msgid "Keymap Editor is a GUI for configuring mappings for remotes, keyboard and other inputs supported by Kodi. Note: existing user defined key mappings will be renamed to .bak."
-msgstr ""
+msgstr "Keymap Editor és una interfície gràfica per configurar les assignacions de comandaments a distància, teclats i altres entrades compatibles amb Kodi. Nota: les assignacions de tecles existents definides per l'usuari es canviaran de nom a .bak."
 
 # Text Messages
 msgctxt "#30000"
 msgid "Keymap Editor"
-msgstr ""
+msgstr "Editor de l'assignació de tecles"
 
 msgctxt "#30001"
 msgid "Failed to remove old keymap file"
-msgstr ""
+msgstr "No s'ha pogut eliminar el fitxer antic d'assignació de tecles"
 
 msgctxt "#30002"
 msgid "Press the key you want to assign now"
-msgstr ""
+msgstr "Premeu ara la tecla que voleu assignar"
 
 msgctxt "#30003"
 msgid "Edit"
-msgstr ""
+msgstr "Edita"
 
 msgctxt "#30004"
 msgid "Reset to default"
-msgstr ""
+msgstr "Restableix el valor per defecte"
 
 msgctxt "#30005"
 msgid "Save"
-msgstr ""
+msgstr "Desa"
 
 msgctxt "#30006"
 msgid "Discard changes?"
-msgstr ""
+msgstr "Voleu descartar els canvis?"
 
 msgctxt "#30007"
 msgid "Select Window to manage shortcuts"
-msgstr ""
+msgstr "Seleccioneu la finestra per gestionar-ne les dreceres"
 
 msgctxt "#30008"
 msgid "Select action category"
-msgstr ""
+msgstr "Seleccioneu la categoria de l'acció"
 
 msgctxt "#30009"
 msgid "Select the action to assign a key"
-msgstr ""
+msgstr "Seleccioneu l'acció a la qual voleu assignar una tecla"
 
 msgctxt "#30010"
 msgid "Timeout in %.0f seconds..."
-msgstr ""
+msgstr "El temps s'esgota d'aquí a %.0f segons..."
 
 msgctxt "#30011"
 msgid "Edit key"
-msgstr ""
+msgstr "Edita la tecla"
 
 msgctxt "#30012"
 msgid "Remove"
-msgstr ""
+msgstr "Elimina"
 
 # empty strings from id 30013 to 30099
 # Window names
 msgctxt "#30100"
 msgid "Global"
-msgstr ""
+msgstr "Global"
 
 msgctxt "#30101"
 msgid "Fullscreen Video"
-msgstr ""
+msgstr "Vídeo en pantalla completa"
 
 msgctxt "#30102"
 msgid "Fullscreen Live TV"
-msgstr ""
+msgstr "TV en directe en pantalla completa"
 
 msgctxt "#30103"
 msgid "Fullscreen Radio"
-msgstr ""
+msgstr "Ràdio en pantalla completa"
 
 msgctxt "#30104"
 msgid "Fullscreen Game"
-msgstr ""
+msgstr "Joc en pantalla completa"
 
 msgctxt "#30105"
 msgid "Home"
-msgstr ""
+msgstr "Inici"
 
 msgctxt "#30106"
 msgid "Programs"
-msgstr ""
+msgstr "Programes"
 
 msgctxt "#30107"
 msgid "Videos"
-msgstr ""
+msgstr "Vídeos"
 
 msgctxt "#30108"
 msgid "Music"
-msgstr ""
+msgstr "Música"
 
 msgctxt "#30109"
 msgid "Pictures"
-msgstr ""
+msgstr "Imatges"
 
 msgctxt "#30110"
 msgid "PVR"
-msgstr ""
+msgstr "PVR"
 
 msgctxt "#30111"
 msgid "Filemanager"
-msgstr ""
+msgstr "Gestor de fitxers"
 
 msgctxt "#30112"
 msgid "Virtual Keyboard"
-msgstr ""
+msgstr "Teclat virtual"
 
 msgctxt "#30113"
 msgid "Player Controls"
-msgstr ""
+msgstr "Controls del reproductor"
 
 msgctxt "#30114"
 msgid "Seek bar"
-msgstr ""
+msgstr "Barra de cerca"
 
 msgctxt "#30115"
 msgid "Music OSD"
-msgstr ""
+msgstr "OSD de música"
 
 msgctxt "#30116"
 msgid "Video OSD Settings"
-msgstr ""
+msgstr "Opcions de l'OSD de vídeo"
 
 msgctxt "#30117"
 msgid "Audio OSD Settings"
-msgstr ""
+msgstr "Opcions de l'OSD d'àudio"
 
 msgctxt "#30118"
 msgid "Visualisation"
-msgstr ""
+msgstr "Visualització"
 
 msgctxt "#30119"
 msgid "Slideshow"
-msgstr ""
+msgstr "Presentació de diapositives"
 
 # empty strings from id 30120 to 30199
 # Navigation
 msgctxt "#30200"
 msgid "Move Left"
-msgstr ""
+msgstr "Mou a l'esquerra"
 
 msgctxt "#30201"
 msgid "Move Right"
-msgstr ""
+msgstr "Mou a la dreta"
 
 msgctxt "#30202"
 msgid "Move Up"
-msgstr ""
+msgstr "Mou amunt"
 
 msgctxt "#30203"
 msgid "Move Down"
-msgstr ""
+msgstr "Mou avall"
 
 msgctxt "#30204"
 msgid "Page Up"
-msgstr ""
+msgstr "Pàgina amunt"
 
 msgctxt "#30205"
 msgid "Page Down"
-msgstr ""
+msgstr "Pàgina avall"
 
 msgctxt "#30206"
 msgid "Select Item"
-msgstr ""
+msgstr "Selecciona l'element"
 
 msgctxt "#30207"
 msgid "Highlight Item"
-msgstr ""
+msgstr "Ressalta l'element"
 
 msgctxt "#30208"
 msgid "Parent Directory"
-msgstr ""
+msgstr "Carpeta superior"
 
 msgctxt "#30209"
 msgid "Back"
-msgstr ""
+msgstr "Enrere"
 
 msgctxt "#30210"
 msgid "Previous Menu"
-msgstr ""
+msgstr "Menú anterior"
 
 msgctxt "#30211"
 msgid "Show Info"
-msgstr ""
+msgstr "Mostra la informació"
 
 msgctxt "#30212"
 msgid "Context Menu"
-msgstr ""
+msgstr "Menú contextual"
 
 msgctxt "#30213"
 msgid "Menu"
-msgstr ""
+msgstr "Menú"
 
 msgctxt "#30214"
 msgid "First Page"
-msgstr ""
+msgstr "Primera pàgina"
 
 msgctxt "#30215"
 msgid "Last Page"
-msgstr ""
+msgstr "Última pàgina"
 
 msgctxt "#30216"
 msgid "Next Letter"
-msgstr ""
+msgstr "Lletra següent"
 
 msgctxt "#30217"
 msgid "Previous Letter"
-msgstr ""
+msgstr "Lletra anterior"
 
 msgctxt "#30218"
 msgid "Scroll Up"
-msgstr ""
+msgstr "Desplaça amunt"
 
 msgctxt "#30219"
 msgid "Scroll Down"
-msgstr ""
+msgstr "Desplaça avall"
 
 msgctxt "#30220"
 msgid "Cursor Left"
-msgstr ""
+msgstr "Cursor a l'esquerra"
 
 msgctxt "#30221"
 msgid "Cursor Right"
-msgstr ""
+msgstr "Cursor a la dreta"
 
 # empty strings from id 30222 to 30299
 # Playback
 msgctxt "#30300"
 msgid "Play"
-msgstr ""
+msgstr "Reprodueix"
 
 msgctxt "#30301"
 msgid "Pause"
-msgstr ""
+msgstr "Pausa"
 
 msgctxt "#30302"
 msgid "Play/Pause"
-msgstr ""
+msgstr "Reprodueix/pausa"
 
 msgctxt "#30303"
 msgid "Stop"
-msgstr ""
+msgstr "Atura"
 
 msgctxt "#30304"
 msgid "Next"
-msgstr ""
+msgstr "Següent"
 
 msgctxt "#30305"
 msgid "Previous"
-msgstr ""
+msgstr "Anterior"
 
 msgctxt "#30306"
 msgid "Fast Forward"
-msgstr ""
+msgstr "Avanç ràpid"
 
 msgctxt "#30307"
 msgid "Rewind"
@@ -286,1003 +286,1003 @@ msgstr "Rebobinar"
 
 msgctxt "#30308"
 msgid "Small Step Back"
-msgstr ""
+msgstr "Salt petit enrere"
 
 msgctxt "#30309"
 msgid "Step Forward"
-msgstr ""
+msgstr "Salt endavant"
 
 msgctxt "#30310"
 msgid "Step Back"
-msgstr ""
+msgstr "Salt enrere"
 
 msgctxt "#30311"
 msgid "Big Step Forward"
-msgstr ""
+msgstr "Salt gran endavant"
 
 msgctxt "#30312"
 msgid "Big Step Back"
-msgstr ""
+msgstr "Salt gran enrere"
 
 msgctxt "#30313"
 msgid "Next Chapter or Big Step Forward"
-msgstr ""
+msgstr "Capítol següent o salt gran endavant"
 
 msgctxt "#30314"
 msgid "Previous Chapter or Big Step Back"
-msgstr ""
+msgstr "Capítol anterior o salt gran enrere"
 
 msgctxt "#30315"
 msgid "Show OSD"
-msgstr ""
+msgstr "Mostra l'OSD"
 
 msgctxt "#30316"
 msgid "Show current play time"
-msgstr ""
+msgstr "Mostra el temps de reproducció actual"
 
 msgctxt "#30317"
 msgid "Show Playlist"
-msgstr ""
+msgstr "Mostra la llista de reproducció"
 
 msgctxt "#30318"
 msgid "Toggle Fullscreen"
-msgstr ""
+msgstr "Commuta la pantalla completa"
 
 msgctxt "#30319"
 msgid "Change Aspect Ratio"
-msgstr ""
+msgstr "Canvia la relació d'aspecte"
 
 msgctxt "#30320"
 msgid "Go to DVD Video Menu"
-msgstr ""
+msgstr "Ves al menú de vídeo del DVD"
 
 msgctxt "#30321"
 msgid "Toggle Repeat"
-msgstr ""
+msgstr "Commuta la repetició"
 
 msgctxt "#30322"
 msgid "Repeat One"
-msgstr ""
+msgstr "Repeteix una"
 
 msgctxt "#30323"
 msgid "Repeat All"
-msgstr ""
+msgstr "Repeteix-ho tot"
 
 msgctxt "#30324"
 msgid "Repeat Off"
-msgstr ""
+msgstr "Desactiva la repetició"
 
 msgctxt "#30325"
 msgid "Toggle Random"
-msgstr ""
+msgstr "Commuta la reproducció aleatòria"
 
 msgctxt "#30326"
 msgid "Random On"
-msgstr ""
+msgstr "Activa la reproducció aleatòria"
 
 msgctxt "#30327"
 msgid "Random Off"
-msgstr ""
+msgstr "Desactiva la reproducció aleatòria"
 
 msgctxt "#30328"
 msgid "Playback Speed Faster"
-msgstr ""
+msgstr "Augmenta la velocitat de reproducció"
 
 msgctxt "#30329"
 msgid "Playback Speed Slower"
-msgstr ""
+msgstr "Redueix la velocitat de reproducció"
 
 msgctxt "#30330"
 msgid "Create Bookmark"
-msgstr ""
+msgstr "Crea un marcador"
 
 msgctxt "#30331"
 msgid "Create Episode Bookmark"
-msgstr ""
+msgstr "Crea un marcador de l'episodi"
 
 msgctxt "#30332"
 msgid "Toggle 3D/Stereoscopic mode"
-msgstr ""
+msgstr "Commuta el mode 3D/estereoscòpic"
 
 msgctxt "#30333"
 msgid "Switch Player"
-msgstr ""
+msgstr "Canvia de reproductor"
 
 msgctxt "#30334"
 msgid "Play Next"
-msgstr ""
+msgstr "Reprodueix el següent"
 
 msgctxt "#30335"
 msgid "Select Program"
-msgstr ""
+msgstr "Selecciona el programa"
 
 msgctxt "#30336"
 msgid "Select Resolution"
-msgstr ""
+msgstr "Selecciona la resolució"
 
 msgctxt "#30337"
 msgid "Shift Video Up"
-msgstr ""
+msgstr "Desplaça el vídeo amunt"
 
 msgctxt "#30338"
 msgid "Shift Video Down"
-msgstr ""
+msgstr "Desplaça el vídeo avall"
 
 msgctxt "#30339"
 msgid "Show Time"
-msgstr ""
+msgstr "Mostra el temps"
 
 msgctxt "#30340"
 msgid "Next Scene"
-msgstr ""
+msgstr "Escena següent"
 
 msgctxt "#30341"
 msgid "Previous Scene"
-msgstr ""
+msgstr "Escena anterior"
 
 msgctxt "#30342"
 msgid "Next Video Stream"
-msgstr ""
+msgstr "Pista de vídeo següent"
 
 msgctxt "#30343"
 msgid "Toggle HDHR"
-msgstr ""
+msgstr "Commuta HDHR"
 
 msgctxt "#30344"
 msgid "Cycle 3D Mode"
-msgstr ""
+msgstr "Canvia cíclicament el mode 3D"
 
 msgctxt "#30345"
 msgid "Next 3D Mode"
-msgstr ""
+msgstr "Mode 3D següent"
 
 msgctxt "#30346"
 msgid "Previous 3D Mode"
-msgstr ""
+msgstr "Mode 3D anterior"
 
 msgctxt "#30347"
 msgid "3D Mono"
-msgstr ""
+msgstr "3D mono"
 
 msgctxt "#30348"
 msgid "Tempo Up"
-msgstr ""
+msgstr "Augmenta el tempo"
 
 msgctxt "#30349"
 msgid "Tempo Down"
-msgstr ""
+msgstr "Redueix el tempo"
 
 # empty strings from id 30348 to 30399
 # Audio
 msgctxt "#30400"
 msgid "Mute"
-msgstr ""
+msgstr "Silencia"
 
 msgctxt "#30401"
 msgid "Volume Up"
-msgstr ""
+msgstr "Apuja el volum"
 
 msgctxt "#30402"
 msgid "Volume Down"
-msgstr ""
+msgstr "Abaixa el volum"
 
 msgctxt "#30403"
 msgid "Next Language"
-msgstr ""
+msgstr "Idioma següent"
 
 msgctxt "#30404"
 msgid "Delay"
-msgstr ""
+msgstr "Retard"
 
 msgctxt "#30405"
 msgid "Delay Minus"
-msgstr ""
+msgstr "Redueix el retard"
 
 msgctxt "#30406"
 msgid "Delay Plus"
-msgstr ""
+msgstr "Augmenta el retard"
 
 msgctxt "#30407"
 msgid "Toggle Digital/Analog"
-msgstr ""
+msgstr "Commuta digital/analògic"
 
 msgctxt "#30408"
 msgid "Volume Amp Up"
-msgstr ""
+msgstr "Augmenta l'amplificació del volum"
 
 msgctxt "#30409"
 msgid "Volume Amp Down"
-msgstr ""
+msgstr "Redueix l'amplificació del volum"
 
 msgctxt "#30410"
 msgid "Volume Amplification"
-msgstr ""
+msgstr "Amplificació del volum"
 
 # empty strings from id 30411 to 30499
 # Pictures
 msgctxt "#30500"
 msgid "Next Picture"
-msgstr ""
+msgstr "Imatge següent"
 
 msgctxt "#30501"
 msgid "Previous Picture"
-msgstr ""
+msgstr "Imatge anterior"
 
 msgctxt "#30502"
 msgid "Rotate Picture"
-msgstr ""
+msgstr "Gira la imatge"
 
 msgctxt "#30503"
 msgid "Rotate Picture CCW"
-msgstr ""
+msgstr "Gira la imatge en sentit antihorari"
 
 msgctxt "#30504"
 msgid "Zoom Out"
-msgstr ""
+msgstr "Allunya"
 
 msgctxt "#30505"
 msgid "Zoom In "
-msgstr ""
+msgstr "Apropa "
 
 msgctxt "#30506"
 msgid "Zoom level Normal"
-msgstr ""
+msgstr "Nivell de zoom normal"
 
 msgctxt "#30507"
 msgid "Zoom level 1"
-msgstr ""
+msgstr "Nivell de zoom 1"
 
 msgctxt "#30508"
 msgid "Zoom level 2"
-msgstr ""
+msgstr "Nivell de zoom 2"
 
 msgctxt "#30509"
 msgid "Zoom level 3"
-msgstr ""
+msgstr "Nivell de zoom 3"
 
 msgctxt "#30510"
 msgid "Zoom level 4"
-msgstr ""
+msgstr "Nivell de zoom 4"
 
 msgctxt "#30511"
 msgid "Zoom level 5"
-msgstr ""
+msgstr "Nivell de zoom 5"
 
 msgctxt "#30512"
 msgid "Zoom level 6"
-msgstr ""
+msgstr "Nivell de zoom 6"
 
 msgctxt "#30513"
 msgid "Zoom level 7"
-msgstr ""
+msgstr "Nivell de zoom 7"
 
 msgctxt "#30514"
 msgid "Zoom level 8"
-msgstr ""
+msgstr "Nivell de zoom 8"
 
 msgctxt "#30515"
 msgid "Zoom level 9"
-msgstr ""
+msgstr "Nivell de zoom 9"
 
 # empty strings from id 30516 to 30599
 # Subtitle
 msgctxt "#30600"
 msgid "Show Subtitles"
-msgstr ""
+msgstr "Mostra els subtítols"
 
 msgctxt "#30601"
 msgid "Next Subtitle"
-msgstr ""
+msgstr "Subtítol següent"
 
 msgctxt "#30602"
 msgid "Browse Subtitle"
-msgstr ""
+msgstr "Cerca un subtítol"
 
 msgctxt "#30603"
 msgid "Cycle Subtitle"
-msgstr ""
+msgstr "Canvia cíclicament el subtítol"
 
 msgctxt "#30604"
 msgid "Delay"
-msgstr ""
+msgstr "Retard"
 
 msgctxt "#30605"
 msgid "Delay Minus"
-msgstr ""
+msgstr "Redueix el retard"
 
 msgctxt "#30606"
 msgid "Delay Plus"
-msgstr ""
+msgstr "Augmenta el retard"
 
 msgctxt "#30607"
 msgid "Align"
-msgstr ""
+msgstr "Alinea"
 
 msgctxt "#30608"
 msgid "Shift Subtitle Up"
-msgstr ""
+msgstr "Desplaça el subtítol amunt"
 
 msgctxt "#30609"
 msgid "Shift Subtitle Down"
-msgstr ""
+msgstr "Desplaça el subtítol avall"
 
 # empty strings from id 30610 to 30699
 # PVR
 msgctxt "#30700"
 msgid "Channel Up"
-msgstr ""
+msgstr "Canal següent"
 
 msgctxt "#30701"
 msgid "Channel Down"
-msgstr ""
+msgstr "Canal anterior"
 
 msgctxt "#30702"
 msgid "Previous channel group"
-msgstr ""
+msgstr "Grup de canals anterior"
 
 msgctxt "#30703"
 msgid "Next channel group"
-msgstr ""
+msgstr "Grup de canals següent"
 
 msgctxt "#30704"
 msgid "PVR Play"
-msgstr ""
+msgstr "Reprodueix (PVR)"
 
 msgctxt "#30705"
 msgid "PVR Play TV"
-msgstr ""
+msgstr "Reprodueix la TV (PVR)"
 
 msgctxt "#30706"
 msgid "PVR Play Radio"
-msgstr ""
+msgstr "Reprodueix la ràdio (PVR)"
 
 msgctxt "#30707"
 msgid "Record"
-msgstr ""
+msgstr "Enregistra"
 
 msgctxt "#30708"
 msgid "Toggle Commskip"
-msgstr ""
+msgstr "Commuta el salt d'anuncis"
 
 msgctxt "#30709"
 msgid "PVR Show Timer Rule"
-msgstr ""
+msgstr "Mostra la regla del temporitzador (PVR)"
 
 msgctxt "#30710"
 msgid "Channel Number Separator"
-msgstr ""
+msgstr "Separador del número de canal"
 
 # empty strings from id 30711 to 30799
 # Item Actions
 msgctxt "#30800"
 msgid "Queue item"
-msgstr ""
+msgstr "Afegeix l'element a la cua"
 
 msgctxt "#30801"
 msgid "Delete item"
-msgstr ""
+msgstr "Suprimeix l'element"
 
 msgctxt "#30802"
 msgid "Copy item"
-msgstr ""
+msgstr "Copia l'element"
 
 msgctxt "#30803"
 msgid "Move item"
-msgstr ""
+msgstr "Mou l'element"
 
 msgctxt "#30804"
 msgid "Move item up"
-msgstr ""
+msgstr "Mou l'element amunt"
 
 msgctxt "#30805"
 msgid "Move item down"
-msgstr ""
+msgstr "Mou l'element avall"
 
 msgctxt "#30806"
 msgid "Rename item"
-msgstr ""
+msgstr "Canvia el nom de l'element"
 
 msgctxt "#30807"
 msgid "Scan item"
-msgstr ""
+msgstr "Explora l'element"
 
 msgctxt "#30808"
 msgid "Toggle Watched"
-msgstr ""
+msgstr "Alterna vist/no vist"
 
 msgctxt "#30809"
 msgid "Increase Rating"
-msgstr ""
+msgstr "Augmenta la valoració"
 
 msgctxt "#30810"
 msgid "Decrease Rating"
-msgstr ""
+msgstr "Redueix la valoració"
 
 msgctxt "#30811"
 msgid "Set Rating"
-msgstr ""
+msgstr "Estableix la valoració"
 
 # empty strings from id 30812 to 30899
 # System
 msgctxt "#30900"
 msgid "Toggle Fullscreen"
-msgstr ""
+msgstr "Commuta la pantalla completa"
 
 msgctxt "#30901"
 msgid "Minimise"
-msgstr ""
+msgstr "Minimitza"
 
 msgctxt "#30902"
 msgid "Shutdown"
-msgstr ""
+msgstr "Apaga"
 
 msgctxt "#30903"
 msgid "Reboot"
-msgstr ""
+msgstr "Reinicia"
 
 msgctxt "#30904"
 msgid "Hibernate"
-msgstr ""
+msgstr "Hiberna"
 
 msgctxt "#30905"
 msgid "Suspend"
-msgstr ""
+msgstr "Suspèn"
 
 msgctxt "#30906"
 msgid "Restart Kodi"
-msgstr ""
+msgstr "Reinicia Kodi"
 
 msgctxt "#30907"
 msgid "Log off"
-msgstr ""
+msgstr "Tanca la sessió"
 
 msgctxt "#30908"
 msgid "Quit Kodi"
-msgstr ""
+msgstr "Surt de Kodi"
 
 msgctxt "#30909"
 msgid "Reset Settings"
-msgstr ""
+msgstr "Restableix la configuració"
 
 msgctxt "#30910"
 msgid "Change Settings Level"
-msgstr ""
+msgstr "Canvia el nivell de configuració"
 
 msgctxt "#30911"
 msgid "Toggle Font"
-msgstr ""
+msgstr "Commuta el tipus de lletra"
 
 # empty strings from id 30912 to 30999
 # Virtual Keyboard
 msgctxt "#31000"
 msgid "Enter"
-msgstr ""
+msgstr "Retorn"
 
 msgctxt "#31001"
 msgid "Shift"
-msgstr ""
+msgstr "Majúscules"
 
 msgctxt "#31002"
 msgid "Symbols"
-msgstr ""
+msgstr "Símbols"
 
 msgctxt "#31003"
 msgid "Backspace"
-msgstr ""
+msgstr "Retrocés"
 
 msgctxt "#31004"
 msgid "0"
-msgstr ""
+msgstr "0"
 
 msgctxt "#31005"
 msgid "1"
-msgstr ""
+msgstr "1"
 
 msgctxt "#31006"
 msgid "2"
-msgstr ""
+msgstr "2"
 
 msgctxt "#31007"
 msgid "3"
-msgstr ""
+msgstr "3"
 
 msgctxt "#31008"
 msgid "4"
-msgstr ""
+msgstr "4"
 
 msgctxt "#31009"
 msgid "5"
-msgstr ""
+msgstr "5"
 
 msgctxt "#31010"
 msgid "6"
-msgstr ""
+msgstr "6"
 
 msgctxt "#31011"
 msgid "7"
-msgstr ""
+msgstr "7"
 
 msgctxt "#31012"
 msgid "8"
-msgstr ""
+msgstr "8"
 
 msgctxt "#31013"
 msgid "9"
-msgstr ""
+msgstr "9"
 
 msgctxt "#31014"
 msgid "Teletext Red"
-msgstr ""
+msgstr "Teletext vermell"
 
 msgctxt "#31015"
 msgid "Teletext Green"
-msgstr ""
+msgstr "Teletext verd"
 
 msgctxt "#31016"
 msgid "Teletext Yellow"
-msgstr ""
+msgstr "Teletext groc"
 
 msgctxt "#31017"
 msgid "Teletext Blue"
-msgstr ""
+msgstr "Teletext blau"
 
 # empty strings from id 31018 to 31099
 # Other
 msgctxt "#31100"
 msgid "Update Video Library"
-msgstr ""
+msgstr "Actualitza la biblioteca de vídeo"
 
 msgctxt "#31101"
 msgid "Update Music Library"
-msgstr ""
+msgstr "Actualitza la biblioteca de música"
 
 msgctxt "#31102"
 msgid "Clean Video Library"
-msgstr ""
+msgstr "Neteja la biblioteca de vídeo"
 
 msgctxt "#31103"
 msgid "Clean Music Library"
-msgstr ""
+msgstr "Neteja la biblioteca de música"
 
 msgctxt "#31104"
 msgid "Player Process Info"
-msgstr ""
+msgstr "Informació del procés del reproductor"
 
 msgctxt "#31105"
 msgid "Player debug"
-msgstr ""
+msgstr "Depuració del reproductor"
 
 msgctxt "#31106"
 msgid "Take screenshot"
-msgstr ""
+msgstr "Fes una captura de pantalla"
 
 msgctxt "#31107"
 msgid "Reload Keymaps"
-msgstr ""
+msgstr "Torna a carregar les assignacions de tecles"
 
 msgctxt "#31108"
 msgid "Increase PAR"
-msgstr ""
+msgstr "Augmenta la PAR"
 
 msgctxt "#31109"
 msgid "Decrease PAR"
-msgstr ""
+msgstr "Redueix la PAR"
 
 msgctxt "#31110"
 msgid "Change resolution"
-msgstr ""
+msgstr "Canvia la resolució"
 
 msgctxt "#31111"
 msgid "Next calibration"
-msgstr ""
+msgstr "Calibratge següent"
 
 msgctxt "#31112"
 msgid "Reset calibration"
-msgstr ""
+msgstr "Restableix el calibratge"
 
 msgctxt "#31113"
 msgid "Show current visualisation preset"
-msgstr ""
+msgstr "Mostra el predefinit de visualització actual"
 
 msgctxt "#31114"
 msgid "Show visualisation preset list"
-msgstr ""
+msgstr "Mostra la llista de predefinits de visualització"
 
 msgctxt "#31115"
 msgid "Next visualisation preset"
-msgstr ""
+msgstr "Predefinit de visualització següent"
 
 msgctxt "#31116"
 msgid "Previous visualisation preset"
-msgstr ""
+msgstr "Predefinit de visualització anterior"
 
 msgctxt "#31117"
 msgid "Lock current visualisation preset"
-msgstr ""
+msgstr "Bloqueja el predefinit de visualització actual"
 
 msgctxt "#31118"
 msgid "Switch to a new random preset"
-msgstr ""
+msgstr "Canvia a un predefinit aleatori nou"
 
 # empty strings from id 31119 to 31199
 # Activate Window
 msgctxt "#31200"
 msgid "Settings"
-msgstr ""
+msgstr "Opcions"
 
 msgctxt "#31201"
 msgid "Player Settings"
-msgstr ""
+msgstr "Opcions del reproductor"
 
 msgctxt "#31202"
 msgid "Programs Settings"
-msgstr ""
+msgstr "Opcions dels programes"
 
 msgctxt "#31203"
 msgid "Information Provider Settings"
-msgstr ""
+msgstr "Opcions del proveïdor d'informació"
 
 msgctxt "#31204"
 msgid "Interface Settings"
-msgstr ""
+msgstr "Opcions de la interfície"
 
 msgctxt "#31205"
 msgid "System Settings"
-msgstr ""
+msgstr "Opcions del sistema"
 
 msgctxt "#31206"
 msgid "Media Settings"
-msgstr ""
+msgstr "Opcions dels mitjans"
 
 msgctxt "#31207"
 msgid "Service Settings"
-msgstr ""
+msgstr "Opcions dels serveis"
 
 msgctxt "#31208"
 msgid "Appearance Settings"
-msgstr ""
+msgstr "Opcions de l'aspecte"
 
 msgctxt "#31209"
 msgid "Peripherals Settings"
-msgstr ""
+msgstr "Opcions dels perifèrics"
 
 msgctxt "#31210"
 msgid "Library Export Settings"
-msgstr ""
+msgstr "Opcions d'exportació de la biblioteca"
 
 msgctxt "#31211"
 msgid "PVR Settings"
-msgstr ""
+msgstr "Opcions del PVR"
 
 msgctxt "#31212"
 msgid "PVR Recording Settings"
-msgstr ""
+msgstr "Opcions d'enregistrament del PVR"
 
 msgctxt "#31213"
 msgid "Game Settings"
-msgstr ""
+msgstr "Opcions del joc"
 
 msgctxt "#31214"
 msgid "Advanced Game Settings"
-msgstr ""
+msgstr "Opcions avançades del joc"
 
 msgctxt "#31215"
 msgid "Game Controllers"
-msgstr ""
+msgstr "Controladors de joc"
 
 msgctxt "#31216"
 msgid "Game Video Filters"
-msgstr ""
+msgstr "Filtres de vídeo del joc"
 
 msgctxt "#31217"
 msgid "Game Video Rotation"
-msgstr ""
+msgstr "Rotació del vídeo del joc"
 
 msgctxt "#31218"
 msgid "Game View Mode"
-msgstr ""
+msgstr "Mode de visualització del joc"
 
 msgctxt "#31219"
 msgid "Skin Settings"
-msgstr ""
+msgstr "Opcions de l'aparença"
 
 msgctxt "#31220"
 msgid "Addon Browser"
-msgstr ""
+msgstr "Cercador de complements"
 
 msgctxt "#31221"
 msgid "Addon Settings"
-msgstr ""
+msgstr "Opcions del complement"
 
 msgctxt "#31222"
 msgid "Profile Settings"
-msgstr ""
+msgstr "Opcions del perfil"
 
 msgctxt "#31223"
 msgid "Lock Settings"
-msgstr ""
+msgstr "Opcions de bloqueig"
 
 msgctxt "#31224"
 msgid "Content Settings"
-msgstr ""
+msgstr "Opcions del contingut"
 
 msgctxt "#31225"
 msgid "Profiles"
-msgstr ""
+msgstr "Perfils"
 
 msgctxt "#31226"
 msgid "System info"
-msgstr ""
+msgstr "Informació del sistema"
 
 msgctxt "#31227"
 msgid "Test Pattern"
-msgstr ""
+msgstr "Patró de prova"
 
 msgctxt "#31228"
 msgid "Screen Calibration"
-msgstr ""
+msgstr "Calibratge de la pantalla"
 
 msgctxt "#31229"
 msgid "Login Screen"
-msgstr ""
+msgstr "Pantalla d'autenticació"
 
 msgctxt "#31230"
 msgid "File Browser"
-msgstr ""
+msgstr "Gestor de fitxers"
 
 msgctxt "#31231"
 msgid "Network Setup"
-msgstr ""
+msgstr "Configuració de la xarxa"
 
 msgctxt "#31232"
 msgid "Access Points"
-msgstr ""
+msgstr "Punts d'accés"
 
 msgctxt "#31233"
 msgid "Mediasource Dialog"
-msgstr ""
+msgstr "Diàleg d'origen dels mitjans"
 
 msgctxt "#31234"
 msgid "Start"
-msgstr ""
+msgstr "Inici"
 
 msgctxt "#31235"
 msgid "Favourites"
-msgstr ""
+msgstr "Preferits"
 
 msgctxt "#31236"
 msgid "Context Menu"
-msgstr ""
+msgstr "Menú contextual"
 
 msgctxt "#31237"
 msgid "Media filter"
-msgstr ""
+msgstr "Filtre multimèdia"
 
 msgctxt "#31238"
 msgid "Visualisation Preset List"
-msgstr ""
+msgstr "Llista de predefinits de visualització"
 
 msgctxt "#31239"
 msgid "Smart Playlist Editor"
-msgstr ""
+msgstr "Editor de llistes de reproducció intel·ligents"
 
 msgctxt "#31240"
 msgid "Smart Playlist Rule"
-msgstr ""
+msgstr "Regla de llista de reproducció intel·ligent"
 
 msgctxt "#31241"
 msgid "Shutdown Menu"
-msgstr ""
+msgstr "Menú d'apagada"
 
 msgctxt "#31242"
 msgid "Fullscreen Info"
-msgstr ""
+msgstr "Informació a pantalla completa"
 
 msgctxt "#31243"
 msgid "Subtitle Search"
-msgstr ""
+msgstr "Cerca de subtítols"
 
 msgctxt "#31244"
 msgid "Weather"
-msgstr ""
+msgstr "El temps"
 
 msgctxt "#31245"
 msgid "Screensaver"
-msgstr ""
+msgstr "Estalvi de pantalla"
 
 msgctxt "#31246"
 msgid "Picture Info"
-msgstr ""
+msgstr "Informació de la imatge"
 
 msgctxt "#31247"
 msgid "Addon Info"
-msgstr ""
+msgstr "Informació del complement"
 
 # empty string 31248
 msgctxt "#31249"
 msgid "Music Playlist"
-msgstr ""
+msgstr "Llista de reproducció de música"
 
 msgctxt "#31250"
 msgid "Music Playlist Editor"
-msgstr ""
+msgstr "Editor de llistes de reproducció de música"
 
 msgctxt "#31251"
 msgid "Music Info"
-msgstr ""
+msgstr "Informació de la música"
 
 msgctxt "#31252"
 msgid "Song Info"
-msgstr ""
+msgstr "Informació de la cançó"
 
 msgctxt "#31253"
 msgid "Movie Info"
-msgstr ""
+msgstr "Informació de la pel·lícula"
 
 msgctxt "#31254"
 msgid "Player Process Info"
-msgstr ""
+msgstr "Informació del procés del reproductor"
 
 msgctxt "#31255"
 msgid "Video Menu"
-msgstr ""
+msgstr "Menú del vídeo"
 
 msgctxt "#31256"
 msgid "Video OSD"
-msgstr ""
+msgstr "OSD de vídeo"
 
 msgctxt "#31257"
 msgid "Colour Management Settings"
-msgstr ""
+msgstr "Opcions de gestió dels colors"
 
 msgctxt "#31258"
 msgid "Subtitle Settings"
-msgstr ""
+msgstr "Opcions dels subtítols"
 
 msgctxt "#31259"
 msgid "Video Time Seek"
-msgstr ""
+msgstr "Salt temporal del vídeo"
 
 msgctxt "#31260"
 msgid "Video Bookmarks"
-msgstr ""
+msgstr "Marcadors de vídeo"
 
 msgctxt "#31261"
 msgid "Video Playlist"
-msgstr ""
+msgstr "Llista de reproducció de vídeo"
 
 msgctxt "#31262"
 msgid "PVR Guide Info"
-msgstr ""
+msgstr "Informació de la guia PVR"
 
 msgctxt "#31263"
 msgid "PVR Recording Info"
-msgstr ""
+msgstr "Informació de l'enregistrament PVR"
 
 msgctxt "#31264"
 msgid "PVR Timer Setting"
-msgstr ""
+msgstr "Configuració del temporitzador PVR"
 
 msgctxt "#31265"
 msgid "PVR Group Manager"
-msgstr ""
+msgstr "Gestor de grups PVR"
 
 msgctxt "#31266"
 msgid "PVR Channel Manager"
-msgstr ""
+msgstr "Gestor de canals PVR"
 
 msgctxt "#31267"
 msgid "PVR Guide Search"
-msgstr ""
+msgstr "Cerca a la guia PVR"
 
 msgctxt "#31268"
 msgid "PVR Channel Scan"
-msgstr ""
+msgstr "Escaneig de canals PVR"
 
 msgctxt "#31269"
 msgid "PVR Update Progress"
-msgstr ""
+msgstr "Progrés de l'actualització del PVR"
 
 msgctxt "#31270"
 msgid "PVR OSD Channels"
-msgstr ""
+msgstr "Canals OSD PVR"
 
 msgctxt "#31271"
 msgid "PVR OSD Guide"
-msgstr ""
+msgstr "Guia OSD PVR"
 
 msgctxt "#31272"
 msgid "TV Channels"
-msgstr ""
+msgstr "Canals de TV"
 
 msgctxt "#31273"
 msgid "TV Recordings"
-msgstr ""
+msgstr "Enregistraments de TV"
 
 msgctxt "#31274"
 msgid "TV Guide"
-msgstr ""
+msgstr "Guia de TV"
 
 msgctxt "#31275"
 msgid "TV Timers"
-msgstr ""
+msgstr "Temporitzadors de TV"
 
 msgctxt "#31276"
 msgid "TV Search"
-msgstr ""
+msgstr "Cerca de TV"
 
 msgctxt "#31277"
 msgid "Radio Channels"
-msgstr ""
+msgstr "Emissores de ràdio"
 
 msgctxt "#31278"
 msgid "Radio Recordings"
-msgstr ""
+msgstr "Enregistraments de ràdio"
 
 msgctxt "#31279"
 msgid "Radio Guide"
-msgstr ""
+msgstr "Guia de ràdio"
 
 msgctxt "#31280"
 msgid "Radio Timers"
-msgstr ""
+msgstr "Temporitzadors de ràdio"
 
 msgctxt "#31281"
 msgid "Radio Timer Rules"
-msgstr ""
+msgstr "Regles del temporitzador de ràdio"
 
 msgctxt "#31282"
 msgid "Radio Search"
-msgstr ""
+msgstr "Cerca de ràdio"
 
 msgctxt "#31283"
 msgid "RDS Info"
-msgstr ""
+msgstr "Informació RDS"
 
 msgctxt "#31284"
 msgid "Movies"
-msgstr ""
+msgstr "Pel·lícules"
 
 msgctxt "#31285"
 msgid "Movie Titles"
-msgstr ""
+msgstr "Títols de pel·lícules"
 
 msgctxt "#31286"
 msgid "TV Shows"
-msgstr ""
+msgstr "Sèries"
 
 msgctxt "#31287"
 msgid "TV Show Titles"
-msgstr ""
+msgstr "Títols de sèries"
 
 msgctxt "#31288"
 msgid "Music Videos"
-msgstr ""
+msgstr "Vídeos musicals"
 
 msgctxt "#31289"
 msgid "Recently Added Movies"
-msgstr ""
+msgstr "Pel·lícules afegides recentment"
 
 msgctxt "#31290"
 msgid "Recently Added Episodes"
-msgstr ""
+msgstr "Episodis afegits recentment"
 
 msgctxt "#31291"
 msgid "Recently Added Music Videos"
-msgstr ""
+msgstr "Vídeos musicals afegits recentment"
 
 msgctxt "#31292"
 msgid "Games"
-msgstr ""
+msgstr "Jocs"
 
 msgctxt "#31293"
 msgid "Games OSD"
-msgstr ""
+msgstr "OSD de jocs"
 
 msgctxt "#31294"
 msgid "Game Pad Input"
-msgstr ""
+msgstr "Entrada del comandament de joc"
 
 msgctxt "#31295"
 msgid "Game Volume"
-msgstr ""
+msgstr "Volum del joc"
