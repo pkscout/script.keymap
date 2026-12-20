@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: XBMC Addons\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2026-04-04 11:13+0000\n"
+"PO-Revision-Date: 2026-12-20 11:25+0000\n"
 "Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-scripts/script-keymap/es_es/>\n"
 "Language: es_es\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.16.2\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "An editor for keymap files"
@@ -28,7 +28,7 @@ msgstr "Keymap Editor es una interfaz gráfica para configurar mapeados de tecla
 # Text Messages
 msgctxt "#30000"
 msgid "Keymap Editor"
-msgstr "Editor de asignación de teclas"
+msgstr "Editor de Asignación de Teclas"
 
 msgctxt "#30001"
 msgid "Failed to remove old keymap file"
@@ -36,7 +36,7 @@ msgstr "Error al borrar antiguo fichero"
 
 msgctxt "#30002"
 msgid "Press the key you want to assign now"
-msgstr "Presiona la tecla que quieres asignar ahora"
+msgstr "Pulsar ahora la tecla que se quiere asignar"
 
 msgctxt "#30003"
 msgid "Edit"
@@ -44,7 +44,7 @@ msgstr "Editar"
 
 msgctxt "#30004"
 msgid "Reset to default"
-msgstr "Restablecer a los valores predeterminados"
+msgstr "Restablecer a los valores por defecto"
 
 msgctxt "#30005"
 msgid "Save"
@@ -86,19 +86,19 @@ msgstr "Global"
 
 msgctxt "#30101"
 msgid "Fullscreen Video"
-msgstr "Vídeo a pantalla completa"
+msgstr "Vídeo a Pantalla Completa"
 
 msgctxt "#30102"
 msgid "Fullscreen Live TV"
-msgstr "TV en directo a pantalla completa"
+msgstr "TV en Directo a Pantalla Completa"
 
 msgctxt "#30103"
 msgid "Fullscreen Radio"
-msgstr "Radio a pantalla completa"
+msgstr "Radio a Pantalla Completa"
 
 msgctxt "#30104"
 msgid "Fullscreen Game"
-msgstr "Juego a pantalla completa"
+msgstr "Juego a Pantalla Completa"
 
 msgctxt "#30105"
 msgid "Home"
@@ -130,11 +130,11 @@ msgstr "Gestor de archivos"
 
 msgctxt "#30112"
 msgid "Virtual Keyboard"
-msgstr "Teclado virtual"
+msgstr "Teclado Virtual"
 
 msgctxt "#30113"
 msgid "Player Controls"
-msgstr "Controles de jugador"
+msgstr "Controles del Reproductor"
 
 msgctxt "#30114"
 msgid "Seek bar"
@@ -164,39 +164,39 @@ msgstr "Presentación"
 # Navigation
 msgctxt "#30200"
 msgid "Move Left"
-msgstr "Mover hacia la izquierda"
+msgstr "Mover hacia la Izquierda"
 
 msgctxt "#30201"
 msgid "Move Right"
-msgstr "Mover hacia la derecha"
+msgstr "Mover hacia la Derecha"
 
 msgctxt "#30202"
 msgid "Move Up"
-msgstr "Mover hacia arriba"
+msgstr "Mover hacia Arriba"
 
 msgctxt "#30203"
 msgid "Move Down"
-msgstr "Mover hacia abajo"
+msgstr "Mover hacia Abajo"
 
 msgctxt "#30204"
 msgid "Page Up"
-msgstr "Página arriba"
+msgstr "Página Arriba"
 
 msgctxt "#30205"
 msgid "Page Down"
-msgstr "Página abajo"
+msgstr "Página Abajo"
 
 msgctxt "#30206"
 msgid "Select Item"
-msgstr "Elegir elemento"
+msgstr "Elegir Elemento"
 
 msgctxt "#30207"
 msgid "Highlight Item"
-msgstr "Seleccionar elemento"
+msgstr "Seleccionar Elemento"
 
 msgctxt "#30208"
 msgid "Parent Directory"
-msgstr "Directorio raíz"
+msgstr "Directorio Raíz"
 
 msgctxt "#30209"
 msgid "Back"
@@ -204,15 +204,15 @@ msgstr "Atrás"
 
 msgctxt "#30210"
 msgid "Previous Menu"
-msgstr "Menú anterior"
+msgstr "Menú Anterior"
 
 msgctxt "#30211"
 msgid "Show Info"
-msgstr "Mostrar información"
+msgstr "Mostrar Información"
 
 msgctxt "#30212"
 msgid "Context Menu"
-msgstr "Menú contextual"
+msgstr "Menú Contextual"
 
 msgctxt "#30213"
 msgid "Menu"
@@ -220,11 +220,11 @@ msgstr "Menú"
 
 msgctxt "#30214"
 msgid "First Page"
-msgstr "Primera página"
+msgstr "Primera Página"
 
 msgctxt "#30215"
 msgid "Last Page"
-msgstr "Última página"
+msgstr "Última Página"
 
 msgctxt "#30216"
 msgid "Next Letter"
@@ -232,23 +232,23 @@ msgstr "Siguiente Letra"
 
 msgctxt "#30217"
 msgid "Previous Letter"
-msgstr "Letra anterior"
+msgstr "Letra Anterior"
 
 msgctxt "#30218"
 msgid "Scroll Up"
-msgstr "Desplazamiento arriba"
+msgstr "Desplazamiento Arriba"
 
 msgctxt "#30219"
 msgid "Scroll Down"
-msgstr "Desplazamiento abajo"
+msgstr "Desplazamiento Abajo"
 
 msgctxt "#30220"
 msgid "Cursor Left"
-msgstr "Cursor izquierdo"
+msgstr "Cursor Izquierdo"
 
 msgctxt "#30221"
 msgid "Cursor Right"
-msgstr "Cursor derecho"
+msgstr "Cursor Derecho"
 
 # empty strings from id 30222 to 30299
 # Playback
@@ -278,7 +278,7 @@ msgstr "Anterior"
 
 msgctxt "#30306"
 msgid "Fast Forward"
-msgstr "Avance rápido"
+msgstr "Avance Rápido"
 
 msgctxt "#30307"
 msgid "Rewind"
@@ -286,31 +286,31 @@ msgstr "Rebobinar"
 
 msgctxt "#30308"
 msgid "Small Step Back"
-msgstr "Pequeño paso atrás"
+msgstr "Pequeño Paso Atrás"
 
 msgctxt "#30309"
 msgid "Step Forward"
-msgstr "Paso adelante"
+msgstr "Paso Adelante"
 
 msgctxt "#30310"
 msgid "Step Back"
-msgstr "Paso atrás"
+msgstr "Paso Atrás"
 
 msgctxt "#30311"
 msgid "Big Step Forward"
-msgstr "Gran paso adelante"
+msgstr "Gran Paso Adelante"
 
 msgctxt "#30312"
 msgid "Big Step Back"
-msgstr "Gran paso atrás"
+msgstr "Gran Paso Atrás"
 
 msgctxt "#30313"
 msgid "Next Chapter or Big Step Forward"
-msgstr "Siguiente capítulo o Gran paso adelante"
+msgstr "Siguiente Capítulo o Gran Paso Adelante"
 
 msgctxt "#30314"
 msgid "Previous Chapter or Big Step Back"
-msgstr "Capítulo anterior o Gran paso atrás"
+msgstr "Capítulo Anterior o Gran Paso Atrás"
 
 msgctxt "#30315"
 msgid "Show OSD"
@@ -322,23 +322,23 @@ msgstr "Mostrar tiempo actual de reproducción"
 
 msgctxt "#30317"
 msgid "Show Playlist"
-msgstr "Mostrar lista"
+msgstr "Mostrar Lista"
 
 msgctxt "#30318"
 msgid "Toggle Fullscreen"
-msgstr "Cambiar a pantalla completa"
+msgstr "Cambiar a Pantalla Completa"
 
 msgctxt "#30319"
 msgid "Change Aspect Ratio"
-msgstr "Cambiar relación de aspecto"
+msgstr "Cambiar Relación de Aspecto"
 
 msgctxt "#30320"
 msgid "Go to DVD Video Menu"
-msgstr "Ir a menú de DVD"
+msgstr "Ir a Menú de DVD"
 
 msgctxt "#30321"
 msgid "Toggle Repeat"
-msgstr "Cambiar repetición"
+msgstr "Cambiar Repetición"
 
 msgctxt "#30322"
 msgid "Repeat One"
@@ -354,7 +354,7 @@ msgstr "No Repetir"
 
 msgctxt "#30325"
 msgid "Toggle Random"
-msgstr "Activar aleatorio"
+msgstr "Activar Aleatorio"
 
 msgctxt "#30326"
 msgid "Random On"
@@ -366,19 +366,19 @@ msgstr "Aleatorio Apagado"
 
 msgctxt "#30328"
 msgid "Playback Speed Faster"
-msgstr "Velocidad de reproducción rápida"
+msgstr "Velocidad de Reproducción Rápida"
 
 msgctxt "#30329"
 msgid "Playback Speed Slower"
-msgstr "Velocidad de reproducción lenta"
+msgstr "Velocidad de Reproducción Lenta"
 
 msgctxt "#30330"
 msgid "Create Bookmark"
-msgstr "Crear marcador"
+msgstr "Crear Marcador"
 
 msgctxt "#30331"
 msgid "Create Episode Bookmark"
-msgstr "Crear marcador de episodio"
+msgstr "Crear Marcador de Episodio"
 
 msgctxt "#30332"
 msgid "Toggle 3D/Stereoscopic mode"
@@ -386,43 +386,43 @@ msgstr "Cambiar modo 3D/Estereoscópico"
 
 msgctxt "#30333"
 msgid "Switch Player"
-msgstr "Cambiar jugador"
+msgstr "Cambiar Reproductor"
 
 msgctxt "#30334"
 msgid "Play Next"
-msgstr "Reproducir siguiente"
+msgstr "Reproducir Siguiente"
 
 msgctxt "#30335"
 msgid "Select Program"
-msgstr "Seleccionar programa"
+msgstr "Seleccionar Programa"
 
 msgctxt "#30336"
 msgid "Select Resolution"
-msgstr "Seleccionar resolución"
+msgstr "Seleccionar Resolución"
 
 msgctxt "#30337"
 msgid "Shift Video Up"
-msgstr "Subir vídeo"
+msgstr "Subir Vídeo"
 
 msgctxt "#30338"
 msgid "Shift Video Down"
-msgstr "Bajar vídeo"
+msgstr "Bajar Vídeo"
 
 msgctxt "#30339"
 msgid "Show Time"
-msgstr "Mostrar hora"
+msgstr "Mostrar Hora"
 
 msgctxt "#30340"
 msgid "Next Scene"
-msgstr "Próxima escena"
+msgstr "Próxima Escena"
 
 msgctxt "#30341"
 msgid "Previous Scene"
-msgstr "Escena anterior"
+msgstr "Escena Anterior"
 
 msgctxt "#30342"
 msgid "Next Video Stream"
-msgstr "Siguiente transmisión de vídeo"
+msgstr "Siguiente Transmisión de Vídeo"
 
 msgctxt "#30343"
 msgid "Toggle HDHR"
@@ -468,7 +468,7 @@ msgstr "Bajar Volumen"
 
 msgctxt "#30403"
 msgid "Next Language"
-msgstr "Siguiente idioma"
+msgstr "Siguiente Idioma"
 
 msgctxt "#30404"
 msgid "Delay"
@@ -488,21 +488,21 @@ msgstr "Activar Digital/Analógico"
 
 msgctxt "#30408"
 msgid "Volume Amp Up"
-msgstr "Subir volumen"
+msgstr "Subir Volumen"
 
 msgctxt "#30409"
 msgid "Volume Amp Down"
-msgstr "Bajar volumen"
+msgstr "Bajar Volumen"
 
 msgctxt "#30410"
 msgid "Volume Amplification"
-msgstr "Amplificación de volumen"
+msgstr "Amplificación de Volumen"
 
 # empty strings from id 30411 to 30499
 # Pictures
 msgctxt "#30500"
 msgid "Next Picture"
-msgstr "Siguiente imagen"
+msgstr "Siguiente Imagen"
 
 msgctxt "#30501"
 msgid "Previous Picture"
@@ -510,11 +510,11 @@ msgstr "Imagen Anterior"
 
 msgctxt "#30502"
 msgid "Rotate Picture"
-msgstr "Girar imagen"
+msgstr "Girar Imagen"
 
 msgctxt "#30503"
 msgid "Rotate Picture CCW"
-msgstr "Girar imagen CCW"
+msgstr "Girar Imagen CCW"
 
 msgctxt "#30504"
 msgid "Zoom Out"
@@ -568,19 +568,19 @@ msgstr "Nivel de zoom 9"
 # Subtitle
 msgctxt "#30600"
 msgid "Show Subtitles"
-msgstr "Mostrar subtítulos"
+msgstr "Mostrar Subtítulos"
 
 msgctxt "#30601"
 msgid "Next Subtitle"
-msgstr "Siguiente subtítulo"
+msgstr "Siguiente Subtítulo"
 
 msgctxt "#30602"
 msgid "Browse Subtitle"
-msgstr "Buscar subtítulo"
+msgstr "Buscar Subtítulo"
 
 msgctxt "#30603"
 msgid "Cycle Subtitle"
-msgstr "Ciclo de subtítulo"
+msgstr "Ciclo de Subtítulo"
 
 msgctxt "#30604"
 msgid "Delay"
@@ -588,11 +588,11 @@ msgstr "Retardo"
 
 msgctxt "#30605"
 msgid "Delay Minus"
-msgstr "Disminuir retardo"
+msgstr "Disminuir Retardo"
 
 msgctxt "#30606"
 msgid "Delay Plus"
-msgstr "Aumentar retardo"
+msgstr "Aumentar Retardo"
 
 msgctxt "#30607"
 msgid "Align"
@@ -600,21 +600,21 @@ msgstr "Alinear"
 
 msgctxt "#30608"
 msgid "Shift Subtitle Up"
-msgstr "Subir subtítulo"
+msgstr "Subir Subtítulo"
 
 msgctxt "#30609"
 msgid "Shift Subtitle Down"
-msgstr "Bajar subtítulo"
+msgstr "Bajar Subtítulo"
 
 # empty strings from id 30610 to 30699
 # PVR
 msgctxt "#30700"
 msgid "Channel Up"
-msgstr "Subir canal"
+msgstr "Subir Canal"
 
 msgctxt "#30701"
 msgid "Channel Down"
-msgstr "Bajar canal"
+msgstr "Bajar Canal"
 
 msgctxt "#30702"
 msgid "Previous channel group"
@@ -646,11 +646,11 @@ msgstr "Activar Commskip"
 
 msgctxt "#30709"
 msgid "PVR Show Timer Rule"
-msgstr "Mostrar regla de temporizador PVR"
+msgstr "Mostrar Regla de Temporizador PVR"
 
 msgctxt "#30710"
 msgid "Channel Number Separator"
-msgstr "Separador de número de canal"
+msgstr "Separador de Número de Canal"
 
 # empty strings from id 30711 to 30799
 # Item Actions
@@ -688,25 +688,25 @@ msgstr "Escanear elemento"
 
 msgctxt "#30808"
 msgid "Toggle Watched"
-msgstr "Activar visto"
+msgstr "Activar Visto"
 
 msgctxt "#30809"
 msgid "Increase Rating"
-msgstr "Aumentar valoración"
+msgstr "Aumentar Valoración"
 
 msgctxt "#30810"
 msgid "Decrease Rating"
-msgstr "Disminuir valoración"
+msgstr "Disminuir Valoración"
 
 msgctxt "#30811"
 msgid "Set Rating"
-msgstr "Establecer valoración"
+msgstr "Establecer Valoración"
 
 # empty strings from id 30812 to 30899
 # System
 msgctxt "#30900"
 msgid "Toggle Fullscreen"
-msgstr "Cambiar a pantalla completa"
+msgstr "Cambiar a Pantalla Completa"
 
 msgctxt "#30901"
 msgid "Minimise"
@@ -742,15 +742,15 @@ msgstr "Salir de Kodi"
 
 msgctxt "#30909"
 msgid "Reset Settings"
-msgstr "Restablecer ajustes"
+msgstr "Restablecer Ajustes"
 
 msgctxt "#30910"
 msgid "Change Settings Level"
-msgstr "Cambiar nivel de ajustes"
+msgstr "Cambiar Nivel de Ajustes"
 
 msgctxt "#30911"
 msgid "Toggle Font"
-msgstr "Cambiar fuente"
+msgstr "Cambiar Fuente"
 
 # empty strings from id 30912 to 30999
 # Virtual Keyboard
@@ -812,41 +812,41 @@ msgstr "9"
 
 msgctxt "#31014"
 msgid "Teletext Red"
-msgstr "Teletexto rojo"
+msgstr "Teletexto Rojo"
 
 msgctxt "#31015"
 msgid "Teletext Green"
-msgstr "Teletexto verde"
+msgstr "Teletexto Verde"
 
 msgctxt "#31016"
 msgid "Teletext Yellow"
-msgstr "Teletexto amarillo"
+msgstr "Teletexto Amarillo"
 
 msgctxt "#31017"
 msgid "Teletext Blue"
-msgstr "Teletexto azul"
+msgstr "Teletexto Azul"
 
 # empty strings from id 31018 to 31099
 # Other
 msgctxt "#31100"
 msgid "Update Video Library"
-msgstr "Actualización de la biblioteca de vídeo"
+msgstr "Actualización de la Colección de Vídeo"
 
 msgctxt "#31101"
 msgid "Update Music Library"
-msgstr "Actualización de la biblioteca de música"
+msgstr "Actualización de la Colección de Música"
 
 msgctxt "#31102"
 msgid "Clean Video Library"
-msgstr "Limpiar la biblioteca de vídeos"
+msgstr "Limpiar la Colección de Vídeos"
 
 msgctxt "#31103"
 msgid "Clean Music Library"
-msgstr "Limpiar biblioteca de música"
+msgstr "Limpiar Colección de Música"
 
 msgctxt "#31104"
 msgid "Player Process Info"
-msgstr "Info de la reproducción en curso"
+msgstr "Info de la Reproducción en Curso"
 
 msgctxt "#31105"
 msgid "Player debug"
@@ -858,7 +858,7 @@ msgstr "Tomar captura de pantalla"
 
 msgctxt "#31107"
 msgid "Reload Keymaps"
-msgstr "Recargar mapas de teclas"
+msgstr "Recargar Mapas de Teclas"
 
 msgctxt "#31108"
 msgid "Increase PAR"
@@ -912,43 +912,43 @@ msgstr "Ajustes"
 
 msgctxt "#31201"
 msgid "Player Settings"
-msgstr "Ajustes de reproductor"
+msgstr "Ajustes de Reproductor"
 
 msgctxt "#31202"
 msgid "Programs Settings"
-msgstr "Ajustes de programas"
+msgstr "Ajustes de Programas"
 
 msgctxt "#31203"
 msgid "Information Provider Settings"
-msgstr "Ajustes de proveedor de información"
+msgstr "Ajustes de Proveedor de Información"
 
 msgctxt "#31204"
 msgid "Interface Settings"
-msgstr "Ajustes de interfaz"
+msgstr "Ajustes de Interfaz"
 
 msgctxt "#31205"
 msgid "System Settings"
-msgstr "Ajustes de sistema"
+msgstr "Ajustes de Sistema"
 
 msgctxt "#31206"
 msgid "Media Settings"
-msgstr "Ajustes de contenido"
+msgstr "Ajustes de Contenido"
 
 msgctxt "#31207"
 msgid "Service Settings"
-msgstr "Ajustes de servicio"
+msgstr "Ajustes de Servicio"
 
 msgctxt "#31208"
 msgid "Appearance Settings"
-msgstr "Ajustes de apariencia"
+msgstr "Ajustes de Apariencia"
 
 msgctxt "#31209"
 msgid "Peripherals Settings"
-msgstr "Ajustes de periféricos"
+msgstr "Ajustes de Periféricos"
 
 msgctxt "#31210"
 msgid "Library Export Settings"
-msgstr "Ajustes de exportación de biblioteca"
+msgstr "Ajustes de Exportación de Colección"
 
 msgctxt "#31211"
 msgid "PVR Settings"
@@ -956,55 +956,55 @@ msgstr "Ajustes de PVR"
 
 msgctxt "#31212"
 msgid "PVR Recording Settings"
-msgstr "Ajustes de grabación PVR"
+msgstr "Ajustes de Grabación PVR"
 
 msgctxt "#31213"
 msgid "Game Settings"
-msgstr "Ajustes de juego"
+msgstr "Ajustes de Juego"
 
 msgctxt "#31214"
 msgid "Advanced Game Settings"
-msgstr "Ajustes avanzados de juego"
+msgstr "Ajustes Avanzados de Juego"
 
 msgctxt "#31215"
 msgid "Game Controllers"
-msgstr "Mandos de juego"
+msgstr "Mandos de Juego"
 
 msgctxt "#31216"
 msgid "Game Video Filters"
-msgstr "Filtros de vídeo de juego"
+msgstr "Filtros de Vídeo de Juego"
 
 msgctxt "#31217"
 msgid "Game Video Rotation"
-msgstr "Rotación de vídeo de juego"
+msgstr "Rotación de Vídeo de Juego"
 
 msgctxt "#31218"
 msgid "Game View Mode"
-msgstr "Modo de vista de juego"
+msgstr "Modo de Vista de Juego"
 
 msgctxt "#31219"
 msgid "Skin Settings"
-msgstr "Ajustes de skin"
+msgstr "Ajustes de Skin"
 
 msgctxt "#31220"
 msgid "Addon Browser"
-msgstr "Explorador de add-ons"
+msgstr "Explorador de Addons"
 
 msgctxt "#31221"
 msgid "Addon Settings"
-msgstr "Ajustes de add-on"
+msgstr "Ajustes de Addon"
 
 msgctxt "#31222"
 msgid "Profile Settings"
-msgstr "Ajustes de perfil"
+msgstr "Ajustes de Perfil"
 
 msgctxt "#31223"
 msgid "Lock Settings"
-msgstr "Ajustes de bloqueo"
+msgstr "Ajustes de Bloqueo"
 
 msgctxt "#31224"
 msgid "Content Settings"
-msgstr "Ajustes de cntenido"
+msgstr "Ajustes de Contenido"
 
 msgctxt "#31225"
 msgid "Profiles"
@@ -1016,31 +1016,31 @@ msgstr "Info del sistema"
 
 msgctxt "#31227"
 msgid "Test Pattern"
-msgstr "Patrón de prueba"
+msgstr "Patrón de Prueba"
 
 msgctxt "#31228"
 msgid "Screen Calibration"
-msgstr "Calibración de pantalla"
+msgstr "Calibración de Pantalla"
 
 msgctxt "#31229"
 msgid "Login Screen"
-msgstr "Inicio de sesión"
+msgstr "Inicio de Sesión"
 
 msgctxt "#31230"
 msgid "File Browser"
-msgstr "Explorador de archivos"
+msgstr "Explorador de Archivos"
 
 msgctxt "#31231"
 msgid "Network Setup"
-msgstr "Configuración de red"
+msgstr "Configuración de Red"
 
 msgctxt "#31232"
 msgid "Access Points"
-msgstr "Puntos de acceso"
+msgstr "Puntos de Acceso"
 
 msgctxt "#31233"
 msgid "Mediasource Dialog"
-msgstr "Diálogo de fuentes multimedia"
+msgstr "Diálogo de Fuentes Multimedia"
 
 msgctxt "#31234"
 msgid "Start"
@@ -1052,7 +1052,7 @@ msgstr "Favoritos"
 
 msgctxt "#31236"
 msgid "Context Menu"
-msgstr "Menú contextual"
+msgstr "Menú Contextual"
 
 msgctxt "#31237"
 msgid "Media filter"
@@ -1060,27 +1060,27 @@ msgstr "Filtro de contenidos"
 
 msgctxt "#31238"
 msgid "Visualisation Preset List"
-msgstr "Lista de visualizaciones"
+msgstr "Lista de Visualizaciones"
 
 msgctxt "#31239"
 msgid "Smart Playlist Editor"
-msgstr "Editor de listas de reproducción inteligentes"
+msgstr "Editor de Listas de Reproducción Inteligentes"
 
 msgctxt "#31240"
 msgid "Smart Playlist Rule"
-msgstr "Reglas de listas de reproducción inteligentes"
+msgstr "Reglas de Listas de Reproducción Inteligentes"
 
 msgctxt "#31241"
 msgid "Shutdown Menu"
-msgstr "Menú de apagado"
+msgstr "Menú de Apagado"
 
 msgctxt "#31242"
 msgid "Fullscreen Info"
-msgstr "Info a pantalla completa"
+msgstr "Info a Pantalla Completa"
 
 msgctxt "#31243"
 msgid "Subtitle Search"
-msgstr "Búsqueda de subtítulos"
+msgstr "Búsqueda de Subtítulos"
 
 msgctxt "#31244"
 msgid "Weather"
@@ -1092,104 +1092,104 @@ msgstr "Salvapantallas"
 
 msgctxt "#31246"
 msgid "Picture Info"
-msgstr "Info de imagen"
+msgstr "Info de Imagen"
 
 msgctxt "#31247"
 msgid "Addon Info"
-msgstr "Info de add-on"
+msgstr "Info de Addon"
 
 # empty string 31248
 msgctxt "#31249"
 msgid "Music Playlist"
-msgstr "Lista de reproducción de música"
+msgstr "Lista de Reproducción de Música"
 
 msgctxt "#31250"
 msgid "Music Playlist Editor"
-msgstr "Editor de lista de reproducción de música"
+msgstr "Editor de Lista de Reproducción de Música"
 
 msgctxt "#31251"
 msgid "Music Info"
-msgstr "Info de música"
+msgstr "Info de Música"
 
 msgctxt "#31252"
 msgid "Song Info"
-msgstr "Info de la canción"
+msgstr "Info de la Canción"
 
 msgctxt "#31253"
 msgid "Movie Info"
-msgstr "Info de la película"
+msgstr "Info de la Película"
 
 msgctxt "#31254"
 msgid "Player Process Info"
-msgstr "Info de la reproducción en curso"
+msgstr "Info de la Reproducción en Curso"
 
 msgctxt "#31255"
 msgid "Video Menu"
-msgstr "Menú de vídeo"
+msgstr "Menú de Vídeo"
 
 msgctxt "#31256"
 msgid "Video OSD"
-msgstr "OSD de vídeo"
+msgstr "OSD de Vídeo"
 
 msgctxt "#31257"
 msgid "Colour Management Settings"
-msgstr "Ajustes de gestión de color"
+msgstr "Ajustes de Gestión de Color"
 
 msgctxt "#31258"
 msgid "Subtitle Settings"
-msgstr "Ajustes de subtítulos"
+msgstr "Ajustes de Subtítulos"
 
 msgctxt "#31259"
 msgid "Video Time Seek"
-msgstr "Búsqueda por tiempo en vídeo"
+msgstr "Búsqueda por Tiempo en Vídeo"
 
 msgctxt "#31260"
 msgid "Video Bookmarks"
-msgstr "Marcadores de vídeo"
+msgstr "Marcadores de Vídeo"
 
 msgctxt "#31261"
 msgid "Video Playlist"
-msgstr "Lista de reproducción de vídeo"
+msgstr "Lista de Reproducción de Vídeo"
 
 msgctxt "#31262"
 msgid "PVR Guide Info"
-msgstr "Info de guía PVR"
+msgstr "Info de Guía PVR"
 
 msgctxt "#31263"
 msgid "PVR Recording Info"
-msgstr "Info de grabación PVR"
+msgstr "Info de Grabación PVR"
 
 msgctxt "#31264"
 msgid "PVR Timer Setting"
-msgstr "Ajuste de temporizador PVR"
+msgstr "Ajuste de Temporizador PVR"
 
 msgctxt "#31265"
 msgid "PVR Group Manager"
-msgstr "Gestor de grupo PVR"
+msgstr "Gestor de Grupo PVR"
 
 msgctxt "#31266"
 msgid "PVR Channel Manager"
-msgstr "Gestor de canales PVR"
+msgstr "Gestor de Canales PVR"
 
 msgctxt "#31267"
 msgid "PVR Guide Search"
-msgstr "Búsqueda en guía PVR"
+msgstr "Búsqueda en Guía PVR"
 
 msgctxt "#31268"
 msgid "PVR Channel Scan"
-msgstr "Búsqueda de canales PVR"
+msgstr "Búsqueda de Canales PVR"
 
 msgctxt "#31269"
 msgid "PVR Update Progress"
-msgstr "Progreso de actualización PVR"
+msgstr "Progreso de Actualización PVR"
 
 msgctxt "#31270"
 msgid "PVR OSD Channels"
-msgstr "OSD de canales PVR"
+msgstr "OSD de Canales PVR"
 
 msgctxt "#31271"
 msgid "PVR OSD Guide"
-msgstr "OSD de guía PVR"
+msgstr "OSD de Guía PVR"
 
 msgctxt "#31272"
 msgid "TV Channels"
@@ -1213,27 +1213,27 @@ msgstr "Búsqueda de TV"
 
 msgctxt "#31277"
 msgid "Radio Channels"
-msgstr "Canales de radio"
+msgstr "Canales de Radio"
 
 msgctxt "#31278"
 msgid "Radio Recordings"
-msgstr "Grabaciones de radio"
+msgstr "Grabaciones de Radio"
 
 msgctxt "#31279"
 msgid "Radio Guide"
-msgstr "Guía de radio"
+msgstr "Guía de Radio"
 
 msgctxt "#31280"
 msgid "Radio Timers"
-msgstr "Temporizadores de radio"
+msgstr "Temporizadores de Radio"
 
 msgctxt "#31281"
 msgid "Radio Timer Rules"
-msgstr "Reglas de temporizadores de radio"
+msgstr "Reglas de Temporizadores de Radio"
 
 msgctxt "#31282"
 msgid "Radio Search"
-msgstr "Búsqueda de radio"
+msgstr "Búsqueda de Radio"
 
 msgctxt "#31283"
 msgid "RDS Info"
@@ -1245,7 +1245,7 @@ msgstr "Películas"
 
 msgctxt "#31285"
 msgid "Movie Titles"
-msgstr "Títulos de películas"
+msgstr "Títulos de Películas"
 
 msgctxt "#31286"
 msgid "TV Shows"
@@ -1253,23 +1253,23 @@ msgstr "Programas de TV"
 
 msgctxt "#31287"
 msgid "TV Show Titles"
-msgstr "Títulos del programa de TV"
+msgstr "Títulos del Programa de TV"
 
 msgctxt "#31288"
 msgid "Music Videos"
-msgstr "Vídeos musicales"
+msgstr "Vídeos Musicales"
 
 msgctxt "#31289"
 msgid "Recently Added Movies"
-msgstr "Películas añadidas recientemente"
+msgstr "Películas Añadidas Recientemente"
 
 msgctxt "#31290"
 msgid "Recently Added Episodes"
-msgstr "Episodios añadidos recientemente"
+msgstr "Episodios Añadidos Recientemente"
 
 msgctxt "#31291"
 msgid "Recently Added Music Videos"
-msgstr "Vídeos musicales añadidos recientemente"
+msgstr "Vídeos Musicales Añadidos Recientemente"
 
 msgctxt "#31292"
 msgid "Games"
@@ -1281,7 +1281,7 @@ msgstr "OSD de Juegos"
 
 msgctxt "#31294"
 msgid "Game Pad Input"
-msgstr "Entrada de mando"
+msgstr "Entrada de Mando"
 
 msgctxt "#31295"
 msgid "Game Volume"
